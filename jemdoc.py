@@ -139,6 +139,7 @@ def standardconf():
   <head>
   <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
   <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   # JJ EDIT (2026-11-22): authorship and license, read by search engines and AI tools. (2026-11-23: CC BY 4.0 -> CC BY-SA 4.0 -> CC BY-NC-ND 4.0.)
   <meta name="author" content="Junjie Dong" />
   <meta name="copyright" content="Junjie Dong. Licensed under CC BY-NC-ND 4.0." />
@@ -354,7 +355,7 @@ def insertmenuitems(f, mname, current, prefix):
     if r: # then we have a menu item.
       link = r.group(2)
       if link[0] == '\\':
-        option = ' target="blank"'
+        option = ' target="_blank"'
         link = link[1:]
       else:
         option = ''
@@ -696,7 +697,8 @@ def replacelinks(b):
         option = ''
         m1 = m1[1:]
     else:
-        option = ' target="blank"'
+        # quotes and underscore are escaped so jemdoc does not turn them into curly quotes or <u>.
+        option = '' if m1.startswith('mailto:') else r' target=\"\_blank\"'
 
     if '@' in m1 and not m1.startswith('mailto:') and not \
        m1.startswith('http://'):

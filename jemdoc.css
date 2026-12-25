@@ -449,8 +449,15 @@ a:focus-visible {
 		display: inline-block;
 		margin-right: 0.8em;
 	}
+	table.imgtable, table.imgtable > tbody, table.imgtable tr {
+		display: block;
+	}
 	table.imgtable td {
 		display: block;
 		padding-left: 0;
+	}
+	#layout-content img {
+		max-width: 100%;
+		height: auto;
 	}
 }
