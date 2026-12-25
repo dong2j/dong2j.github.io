@@ -71,7 +71,7 @@ body {
 	background: var(--paper);
 	text-align: left;
 	vertical-align: top;
-	width: 800px;
+	width: 680px;
 }
 
 #layout-menu a {
@@ -168,6 +168,7 @@ h1 {
 h2 {
 	padding-top: 0.8em;
 	font-size: 125%;
+	border-bottom: none;
 }
 
 h2 + h3 {
@@ -418,6 +419,11 @@ table.imgtable, table.imgtable td {
 /* Image and the text beside it start at the same top line */
 table.imgtable td {
 	vertical-align: top;
+}
+
+/* ...and the image lines up with the left edge of the text */
+table.imgtable td:first-child {
+	padding-left: 0;
 }
 
 /* Pressed links darken to ink */

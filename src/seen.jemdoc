@@ -10,7 +10,7 @@
 {}{raw}
 <!-- data-folder: where this slideshow's photos live; max-width: frame size; aspect-ratio: frame shape -->
 <div class="slideframe" data-folder="figs/seen/field/"
-     style="width:100%; max-width:300px; aspect-ratio:4/3; background-color:#ede8de; background-size:contain; background-position:center; background-repeat:no-repeat; border-radius:6px; cursor:pointer; position:relative;">
+     style="width:100%; max-width:300px; aspect-ratio:4/3; background-color:#ede8de; background-size:contain; background-position:center; background-repeat:no-repeat; cursor:pointer; position:relative;">
   <a href="#" class="prev" style="left:8px; position:absolute; top:50%; transform:translateY(-50%); width:28px; height:28px; line-height:26px; text-align:center; border-radius:50%; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:20px; text-decoration:none; border:none;">&lsaquo;</a>
   <a href="#" class="next" style="right:8px; position:absolute; top:50%; transform:translateY(-50%); width:28px; height:28px; line-height:26px; text-align:center; border-radius:50%; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:20px; text-decoration:none; border:none;">&rsaquo;</a>
   <span class="count" style="position:absolute; top:8px; right:8px; padding:1px 8px; border-radius:10px; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:0.8em;"></span>
@@ -22,7 +22,7 @@
 ~~~
 {}{raw}
 <div class="slideframe" data-folder="figs/seen/archive/"
-     style="width:100%; max-width:300px; aspect-ratio:4/3; background-color:#ede8de; background-size:contain; background-position:center; background-repeat:no-repeat; border-radius:6px; cursor:pointer; position:relative;">
+     style="width:100%; max-width:300px; aspect-ratio:4/3; background-color:#ede8de; background-size:contain; background-position:center; background-repeat:no-repeat; cursor:pointer; position:relative;">
   <a href="#" class="prev" style="left:8px; position:absolute; top:50%; transform:translateY(-50%); width:28px; height:28px; line-height:26px; text-align:center; border-radius:50%; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:20px; text-decoration:none; border:none;">&lsaquo;</a>
   <a href="#" class="next" style="right:8px; position:absolute; top:50%; transform:translateY(-50%); width:28px; height:28px; line-height:26px; text-align:center; border-radius:50%; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:20px; text-decoration:none; border:none;">&rsaquo;</a>
   <span class="count" style="position:absolute; top:8px; right:8px; padding:1px 8px; border-radius:10px; background:rgba(245,242,235,0.8); color:#2c2a24; font-size:0.8em;"></span>
