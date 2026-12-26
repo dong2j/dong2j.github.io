@@ -1,0 +1,61 @@
+# jemdoc: menu{MENU}{teaching.html}, title{GEO 503}
+
+= GEO 503: Mineral Equilibria
+
+*Semester*: TBD · *Credits*: TBD · *Location*: TBD\n
+*Lecture*: TBD (once a week, 2 hours) · *Lab*: TBD (once a week, 2 hours)\n
+*Instructor*: Junjie Dong · *Email*: [mailto:junjie.dong@stonybrook.edu junjie.dong@stonybrook.edu] · *Office Hours*: By appointment
+
+== Description
+This class applies the principles of chemical thermodynamics to geochemical and petrological problems. Topics include the first and second laws, composition space, homogeneous and heterogeneous equilibrium, and phase diagrams.
+
+== Prerequisites
+Students need some familiarity with calculus with partial derivatives. They are expected to have taken one class in physical chemistry, thermodynamics, or petrology, or to have permission of the instructor.
+
+== Learning Outcomes
+By the end of the class, students will be able to:
+- Derive the conditions of equilibrium and stability from the first and second laws.
+- Explain a phase diagram from the shape of its energy surfaces.
+- Draw a two-component phase diagram from free energy curves.
+- Find errors in the geometries of published resources.
+
+== Text
+Thompson, J.B. /Thermodynamics and Phase Equilibria/. Lecture notes by Ed Stolper, Harvard, circa 1970s.
+
+== Assessment
+*Lab Work (50\%)*: In each lab, students are given one problem set with two problems. They work by hand in groups of two or three. They do not use AI in the lab. Each student gives their own pages to the instructor or TA before the lab ends. After some labs, students explore the same phase diagram. The diagram comes from a thermodynamic free energy minimization code, such as HeFESTo. Students compare it with their own diagram. The class has no other homework, but students must read the notes before each lecture.
+
+*Test (20\%)*: The test is in the lab in Week 8. Students cannot use notes or AI. Each student derives one result and draws one phase diagram.
+
+*Final Project (30\%)*: Each student selects one published phase diagram of a planetary material. The student compares the diagram with the rules in the notes. The student then draws the free energy curves that agree with the diagram. Students can use AI for the project, but they must disclose it. The grade comes from a 20-minute defense at the board.
+
+== Schedule
+The schedule may change. The instructor announces changes in class. The page numbers are the "scan p." numbers in the margin of the notes.
+
+~~~
+{}{table}{schedule}
+Week | Topic | Reading ||
+1 | Terminology, Temperature, and the First Law | pp. 2--14 ||
+2 | Entropy and the Second Law | pp. 14--26 ||
+3 | Composition Space | pp. 26--37 ||
+4 | Transformation of Components | pp. 37--46 ||
+5 | Homogeneous Equilibrium | pp. 46--56 ||
+6 | Stability and Heterogeneous Equilibrium | pp. 56--66 ||
+7 | One Component: Energy Surfaces and the Critical Point | pp. 66--80 ||
+8 | Ice, Water, Steam, and Potentials. *Test* | pp. 80--95 ||
+9 | Two Components: Free Energy Curves | pp. 95--110 ||
+10 | Two Components: Phase Diagrams | pp. 110--126 ||
+11 | Two Components: Analytic Treatment | pp. 126--148 ||
+12 | Pure Phases and Degenerate Points | pp. 148--169 ||
+13 | Three Components | pp. 169--193 ||
+14 | More than Three Components. *Project Defenses* | pp. 232--250
+~~~
+
+== Policies
+. Students must attend each class and read the notes before each lecture.
+. A student who will miss a lab must contact the instructor before the lab.
+. We follow the [https://www.stonybrook.edu/commcms/studentaffairs/sccs/conduct.php Code of Student Responsibility]; additional expectations will be discussed and established together in the first class.
+. We follow the University's [https://www.stonybrook.edu/commcms/academic_integrity/policies_procedures/index.php Academic Integrity Policy] (including on [https://www.stonybrook.edu/commcms/academic_integrity/generative-ai/index.php?accordion=content-d19e272 Generative AI and LLMs]); any use must be disclosed. Faculty are required to report suspected violations to the Academic Judiciary.
+. If a disability may affect your coursework, contact the [mailto:sasc@stonybrook.edu Student Accessibility Support Center] (Stony Brook Union Suite 107, 631-632-6748) to arrange accommodations. All information is confidential.
+. Course materials posted online are for the exclusive use of students enrolled in this course and may not be redistributed, per the TEACH Act.
+. Disruptive behavior that compromises the learning environment may be reported to the Office of University Community Standards.
